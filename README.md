@@ -25,7 +25,6 @@ I'm Zamira Grippi, also known as Lotoz. I'm focused on cybersecurity, especially
 ## Selected Projects
 
 - [PenguiAntivirus](https://github.com/Lotoz/PenguiAntivirus) — A security auditing tool for Linux systems.
-- [Responde-test-IA](https://github.com/Lotoz/Responde-test-IA-) — An experimental browser extension that analyzes web forms and quizzes with AI suggestions using cloud or local models.
 - [Diplomacy for Dukes](https://github.com/Lotoz/Diplomacy-API-RestFull-Springboot) — A REST API for the Diplomacy game.
 - [Pomodoro War](https://github.com/Lotoz/The-Adventure-of-the-Pomodoro) — A gamified task manager and Pomodoro timer where focused work powers a fantasy army.
 
